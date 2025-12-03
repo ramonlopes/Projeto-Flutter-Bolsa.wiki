@@ -192,8 +192,3 @@ Template mínimo de PR:
 - Contato: ramonlopes (GitHub) — abra issues para bugs e solicitações de feature.
 
 ---
-
-Se quiser, eu adapto esse conteúdo com:
-- Textos e imagens reais (forneça screenshots).
-- Um template para a página "Configuração" separada com variáveis e exemplos de integração.
-- Um arquivo CONTRIBUTING.md e um modelo de ISSUE/PR que eu posso criar para você.
